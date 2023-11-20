@@ -19,7 +19,7 @@ Today, we recommend choice number 2. Using this way, you will be able to keep or
 Permanently short contacts on internal the two round contacts on the internal plate named  MaskROM:
 ![IHOST_maskROM_soldering](https://github.com/VitorFrost/ha-operating-system/assets/5491480/44f76af2-47ab-4df4-815f-83d06010b61b)
 
-Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image from [latest release](/releases/latest).
+Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image from [latest release](/darkxst/ha-operating-system/releases/latest).
 
 To use option number 1, you can only short it at the startup for a few seconds to flash the image from the SD card to the internal memory permanently. (files `boot.img.xz`)
 
