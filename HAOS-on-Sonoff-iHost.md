@@ -14,13 +14,17 @@ There are two ways:
 2. Setting the device to booting directly from the SD card. 
 
 Today, we recommend choice number 2. Using this way, you will be able to keep original ROM. To do this, you will need to open the right panel of the device, and permanently short the two round contacts on the plate named MaskROM:
+![Open_IHOST_Board](https://github.com/VitorFrost/ha-operating-system/assets/5491480/ec91c5f4-5761-4d5f-bbb4-c37d18944e82)
 
+Permanently short contacts on internal the two round contacts on the internal plate named  MaskROM:
+![IHOST_maskROM_soldering](https://github.com/VitorFrost/ha-operating-system/assets/5491480/44f76af2-47ab-4df4-815f-83d06010b61b)
 
-Permanently short contacts on internal MaskROM button to always boot from SD Card. Short for about 5s if booting the installer image.
+Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image.
 
+To use option number 1, you can only short it at the startup for a few seconds to flash the image from the SD card to the internal memory permanently. (files `boot.img.xz`)
 
 ## Debug Console
-
+You can use the debug console after the HAOS is running. 
 Power your ihost from a USB port on your PC and you get a debug console on iHost host.
 `/dev/ttyACM0` on Linux, `COMx` on Windows.
 
