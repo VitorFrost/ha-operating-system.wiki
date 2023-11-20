@@ -21,5 +21,13 @@ On the first time, you may need to upgrade the ZHA firmware.
 ![image](https://github.com/VitorFrost/ha-operating-system/assets/5491480/1b64591c-3f09-4cac-8918-5a3683c23554)
 
 
-
+# ZHA Configuration:
+1. Open the Home Assistant web page;
+2. Go to `Settings `-> `Devices and Services`;
+3. Click in `+ ADD INTEGRATION` an `Zigbee Home Automation`
+4. Configure:
+*  On-board EFR32MG21 EZSP Zigbee radio
+*  Device port: `/dev/ttyS4`
+*  Baudrate : `115200`
+*  Hardware flow control: `OFF` (software)
 
