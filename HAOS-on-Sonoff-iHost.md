@@ -19,14 +19,18 @@ Today, we recommend choice number 2. Using this way, you will be able to keep or
 Permanently short contacts on internal the two round contacts on the internal plate named  MaskROM:
 ![IHOST_maskROM_soldering](https://github.com/VitorFrost/ha-operating-system/assets/5491480/44f76af2-47ab-4df4-815f-83d06010b61b)
 
-Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image.
+Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image from [latest release](github.com/darkxst/ha-operating-system/releases/latest).
 
 To use option number 1, you can only short it at the startup for a few seconds to flash the image from the SD card to the internal memory permanently. (files `boot.img.xz`)
 
 ## Debug Console
-You can use the debug console after the HAOS is running. 
+You can use the debug console after the HAOS is running.
 Power your ihost from a USB port on your PC and you get a debug console on iHost host.
-`/dev/ttyACM0` on Linux, `COMx` on Windows.
+`/dev/ttyACM0` on Linux, `COMx` on Windows. The default user is `root` and there is _no password_
+
+More info related to this can be found here (_Home Assistant Yellow tutorial_):
+* [Windows](https://yellow.home-assistant.io/guides/use-serial-console-windows/)
+* [Linux and MacOS](https://yellow.home-assistant.io/guides/use-serial-console-linux-macos/)
 
 ## USB Updates
 
